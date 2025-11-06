@@ -1,0 +1,13 @@
+CREATE DATABASE IF NOT EXISTS parkiran CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
+USE parkiran;
+
+CREATE TABLE kendaraan (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  kode VARCHAR(10) NOT NULL,
+  nama VARCHAR(100) NOT NULL,
+  jenis VARCHAR(50) NOT NULL,
+  bahan_bakar VARCHAR(50) DEFAULT NULL,
+  kapasitas_mesin INT DEFAULT NULL,
+  status_parkir VARCHAR(20) DEFAULT 'Masuk',
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
